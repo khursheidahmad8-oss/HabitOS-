@@ -1,0 +1,6 @@
+{
+  "name": "HabitOS AI",
+  "description": "Your AI Life Operating System. Habit Tracker with AI Daily Coach, Mood Auto-adjustment, Challenges, Weekly Reports, AI Vision and Voice logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
